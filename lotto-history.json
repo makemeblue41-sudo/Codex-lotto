@@ -1,7 +1,7 @@
 {
   "source": "snapshot",
-  "generatedAt": "2026-12-13T04:47:02.264Z",
-  "roundCount": 1254,
+  "generatedAt": "2026-12-19T16:55:57.730Z",
+  "roundCount": 1255,
   "rounds": [
     {
       "round": 1,
@@ -16304,6 +16304,19 @@
         43
       ],
       "bonus": 23
+    },
+    {
+      "round": 1255,
+      "date": "2026-12-19",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus": 27
     }
   ]
 }
